@@ -1,6 +1,6 @@
 # k-integration-teams
 
-K0590 · 团队通知接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0590 · 团队通知接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Microsoft Teams 团队卡片通知接口：强制 HTTPS Webhook、28KB 卡片上限、关联 ID 去重与 429 节流退避。
 
@@ -11,7 +11,7 @@ Microsoft Teams 团队卡片通知接口：强制 HTTPS Webhook、28KB 卡片上
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import integration_teams;`：
 
 ```sh
-k add kense-labs/k-integration-teams --version "^0.1.0"
+k add kense-labs/k-integration-teams --version "^0.1.1"
 k lock
 k audit
 ```
