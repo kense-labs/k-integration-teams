@@ -18,5 +18,12 @@ fn main() {
 
     // 03: minimal 1-byte payload
     assert(integration_teams::notify_team("https://teams.local/w", 1, false, 200, 0).ok);
+    // diagnostic coverage
+    assert(integration_teams::teams_diagnostic(0) == "ok");
+    assert(integration_teams::teams_diagnostic(1) == "invalid_teams_webhook_url");
+    assert(integration_teams::teams_diagnostic(2) == "card_payload_exceeds_28kb");
+    assert(integration_teams::teams_diagnostic(3) == "teams_throttled_429");
+    assert(integration_teams::teams_diagnostic(99) == "unknown_teams_error");
+    assert(integration_teams::teams_diagnostic(-1) == "unknown_teams_error");
     print("E2E OK");
 }
