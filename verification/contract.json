@@ -1,0 +1,8 @@
+{
+  "scope": "Microsoft Teams 团队卡片通知接口：强制 HTTPS Webhook、28KB 卡片上限、关联 ID 去重与 429 节流退避。",
+  "domain": "Webhook URL、卡片字节数 0..28673、重复关联 ID 与 429 限流组合。",
+  "mutant": [
+    "payload_bytes <= 0 || payload_bytes > 28672",
+    "payload_bytes <= 0 || payload_bytes > 28673"
+  ]
+}
