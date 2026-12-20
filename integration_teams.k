@@ -1,6 +1,6 @@
 namespace integration_teams;
 import std;
-import .internal.core;
+import .internal.integration_teams_core;
 
 struct TeamsNotifyResult {
     ok:              bool = false,
@@ -24,7 +24,7 @@ fn notify_team(
     http_status:     i64,
     retry_after:     i64,
 ) -> TeamsNotifyResult {
-    if !core::valid_teams_url(webhook_url) {
+    if !integration_teams_core::valid_teams_url(webhook_url) {
         return TeamsNotifyResult { ok: false, rc: 1, .. };
     }
     if payload_bytes <= 0 || payload_bytes > 28672 {

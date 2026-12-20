@@ -1,4 +1,4 @@
-namespace core;
+namespace integration_teams_core;
 import std;
 
 fn valid_teams_url(u: const u8[:]) -> bool {
