@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `c7c874e63b3db9939365b738e277f87d897e6050`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `e480053c9881456fe1ce0c04843cf56e2a5b66e2`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为Microsoft Teams 团队卡片通知接口：强制 HTTPS Webhook、28KB 卡片上限、关联 ID 去重与 429 节流退避。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 2 个，为假的有 14 个。
 - 输入边界为Webhook URL、卡片字节数 0..28673、重复关联 ID 与 429 限流组合。
