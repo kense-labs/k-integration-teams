@@ -9,7 +9,7 @@ struct TeamsNotifyResult {
     retry_after_sec: i64  = 0,
 }
 
-fn teams_diagnostic(rc: i64) -> const u8[:] {
+inline fn teams_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_teams_webhook_url"; }
     if rc == 2 { return "card_payload_exceeds_28kb"; }
@@ -17,7 +17,7 @@ fn teams_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_teams_error";
 }
 
-fn notify_team(
+inline fn notify_team(
     webhook_url:     const u8[:],
     payload_bytes:   i64,
     duplicate_event: bool,
